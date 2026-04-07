@@ -20,7 +20,7 @@ dependencies:
   path: ^1.9.0
   permission_handler: ^11.3.0
   image_picker: ^1.0.7
-  get_it: ^9.2.0
+  get_it: ^9.2.1
   api_client:
     path: packages/api_client
   get: ^4.7.3
